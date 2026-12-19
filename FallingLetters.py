@@ -2,6 +2,8 @@
 """
 FALLING LETTERS - a terminal typing game.
 
+NOTE: AI Wrote this code, but tested by me.
+
 Letters rain down from the top of the screen. Type them before they hit
 the ground. Every 20 hits the level goes up and things get faster.
 
